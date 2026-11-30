@@ -1,0 +1,10 @@
+name: Organization CI smoke test
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  quality:
+    uses: haidaitoubaba/github-ci-templates/.github/workflows/python-quality.yml@3bf9da13f44a5894aa139d1d91136dcb2eccd6f8
